@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>價格拉桿測試：版本 1 左側直向</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-version="1">
+<div class="app">
+
+  <!-- 1. 啟動頁：1.5 秒後自動進入首頁 -->
+  <section class="screen splash" id="splash"><strong>旅遊 App</strong></section>
+
+  <!-- 2. 首頁：按「住宿」進入住宿頁 -->
+  <section class="screen home" id="home" hidden>
+    <div class="scroll">
+      <header class="home-top">
+        <strong>旅遊 App</strong>
+        <span class="member"><i class="dot brown"></i>金級會員</span>
+        <span class="coin"><i class="dot gold"></i></span>
+      </header>
+
+      <div class="panel">
+        <div class="main-menu">
+          <a href="#stay"><b data-icon="bed"></b>住宿</a>
+          <span><b data-icon="plane"></b>機票</span>
+          <span><b data-icon="combo"></b>機票 + 住宿</span>
+          <span><b data-icon="train"></b>高鐵/火車</span>
+        </div>
+        <div class="sub-menu">
+          <span><b data-icon="house"></b>民宿</span>
+          <span><b data-icon="ticket"></b>門票/體驗</span>
+          <span><b data-icon="car"></b>租車/機場<br>接送</span>
+          <span><em class="tag">新年優惠</em><b data-icon="flag"></b>包團/旅行團</span>
+          <span><b data-icon="down"></b>+10 個</span>
+        </div>
+      </div>
+
+      <div class="shortcuts">
+        <span><b data-icon="gift"></b>優惠</span>
+        <span><b data-icon="calendar"></b>展覽活動</span>
+        <span><em class="tag">新年旅行</em><b data-icon="route"></b>行程規劃</span>
+        <span><b data-icon="trend"></b>熱門趨勢</span>
+        <span><b data-icon="medal"></b>精選榜單</span>
+      </div>
+
+      <div class="search-bar"><b data-icon="chat"></b><span>台北的住宿</span><b data-icon="mic"></b><i data-icon="search"></i></div>
+      <div class="keywords"><span>台北到澳門機票</span><span>2026 年度旅行回顧</span><strong><b data-icon="pin"></b>旅遊地圖</strong></div>
+
+      <div class="cards">
+        <div>
+          <article class="promo-big"><h2>活動標題</h2><p>活動說明文字第一行<br>活動說明文字第二行</p><div class="photo" data-icon="image"></div><em>立即出發</em></article>
+          <div class="photo tall"></div>
+        </div>
+        <div>
+          <article class="promo-small"><h2>活動標題</h2><em>6 折起</em><div class="photo" data-icon="image"></div></article>
+          <article class="topic"><p>台北潮牌尋寶<small>探索更多 ›</small></p><div class="photo"></div></article>
+          <div class="photo tall"></div>
+        </div>
+      </div>
+    </div>
+    <nav class="tabs">
+      <span class="on"><b data-icon="house"></b>主頁</span>
+      <span class="new"><b data-icon="mail"></b>訊息</span>
+      <span><b data-icon="people"></b>社區</span>
+      <span><b data-icon="bag"></b>我的行程</span>
+      <span><b data-icon="user"></b>帳戶</span>
+    </nav>
+  </section>
+
+  <!-- 3. 住宿頁：按「篩選」進入篩選頁 -->
+  <section class="screen stay" id="stay" hidden>
+    <div class="scroll">
+      <div class="hero">
+        <a class="round" href="#home" aria-label="回到首頁" data-icon="back"></a>
+        <span class="round points"><i class="dot gold"></i><small>143</small></span>
+        <span class="round" data-icon="more"></span>
+        <p class="tip">此訂單即慳 <b>HK$11.21</b></p>
+        <h1>酒店及住宿</h1>
+      </div>
+      <div class="form">
+        <p class="line first"><b data-icon="search"></b><strong>東京</strong><small>日本</small><i class="clear" data-icon="close"></i><b data-icon="mic"></b></p>
+        <p class="line"><b data-icon="calendar"></b><strong class="date">12月30日 週三 - 12月31日 週四</strong><span>1 晚</span></p>
+        <p class="line"><b data-icon="user"></b><span class="guests"><strong>1</strong>間房 <strong>2</strong>位成人 <strong>0</strong>位小童</span></p>
+        <div class="chips"><a href="#filter"><b data-icon="filter"></b>篩選</a><span>民宿及公寓</span><span>酒店</span><span>用戶評分：非常好 9+</span></div>
+        <label class="prefer"><input type="checkbox">優先顯示民宿及公寓式住宿</label>
+        <div class="big-button">搜尋</div>
+      </div>
+      <div class="quick">
+        <span><b data-icon="heart"></b>已收藏</span>
+        <span><b data-icon="order"></b>訂單</span>
+        <span class="new"><b data-icon="discount"></b>我的優惠</span>
+        <span><b data-icon="clock"></b>已瀏覽</span>
+      </div>
+      <div class="reward">
+        <h2>新用戶獎賞<em>領取所有</em></h2>
+        <p><span>高達 HK$110 優惠<small>新用戶優惠代碼</small></span><span>高達 8 折<small>首次預訂優惠</small></span></p>
+      </div>
+      <h2 class="places-title">揀選您喜愛的目的地</h2>
+      <div class="places"><div class="photo"></div><div class="photo"></div><div class="photo"></div></div>
+    </div>
+    <div class="ai"><b data-icon="chat"></b>問 AI 或按住說話</div>
+  </section>
+
+  <!-- 4. 篩選頁：價格拉桿在這裡，選項清單由 app.js 產生 -->
+  <section class="screen filter" id="filter" hidden>
+    <header class="sheet-top"><a href="#stay" aria-label="關閉篩選" data-icon="close"></a><h1>篩選</h1></header>
+    <div class="scroll" id="filterScroll">
+      <h2>熱門篩選條件</h2>
+      <div id="popular"></div>
+
+      <h2>價格 (1 晚)</h2>
+      <select aria-label="價格計算方式"><option>每房每晚價格（未連稅及附加費）</option></select>
+      <div id="priceSlider"></div>
+      <p class="summary"><strong id="priceText"></strong><span id="roomText"></span></p>
+
+      <h2>星級 <b data-icon="info"></b></h2>
+      <div id="stars"></div>
+      <h2>用戶評分</h2>
+      <div id="rating"></div>
+    </div>
+    <footer class="sheet-bottom"><button id="clear">清空</button><button id="apply"></button></footer>
+  </section>
+
+  <!-- 5. 結果頁：確認套用了什麼價格 -->
+  <section class="screen result" id="result" hidden>
+    <h1>已套用篩選</h1>
+    <p class="picked" id="resultPrice"></p>
+    <p id="resultRooms"></p>
+    <p id="resultOptions"></p>
+    <a class="big-button" href="#filter">回到篩選頁</a>
+    <button id="restart">從頭再測一次</button>
+  </section>
+
+</div>
+<script src="icons.js"></script>
+<script src="price-slider.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
